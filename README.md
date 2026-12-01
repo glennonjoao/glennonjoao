@@ -27,8 +27,7 @@ Atualmente, estou focado em desenvolver minhas habilidades em bancos de dados, c
 
 ## 📫 Contato
 
-- GitHub: [@glennonjoao](https://github.com/glennonjoao)## Hi there 👋
-
+- GitHub: [@glennonjoao](https://github.com/glennonjoao)
 <!--
 **glennonjoao/glennonjoao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
